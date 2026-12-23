@@ -1,0 +1,5 @@
+# YAML and the demo sources use spaces for indentation.
+*.yml  whitespace=trailing-space,tab-in-indent
+*.html whitespace=trailing-space,tab-in-indent
+*.css  whitespace=trailing-space,tab-in-indent
+*.mjs  whitespace=trailing-space,tab-in-indent
