@@ -4,7 +4,7 @@ Both versions pass **6/8 cases (75%)**, yet v2 fails both cases where it should
 abstain. It invents a delivery date and a price. One routing fix and one
 extraction fix cancel out those two losses in the overall score.
 
-**Live demo** · _Add the verified GitHub Pages URL here after publishing._
+**[Open the live demo](https://andrewyu.co/02-eval-slice-diff/)**
 
 [Scoring source](./public/compare.mjs) · [Synthetic fixtures and outputs](./public/fixtures.mjs) · [Demo source](./public/app.mjs) · [Tests](./test/compare.test.mjs)
 
